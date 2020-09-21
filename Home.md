@@ -1,1 +1,1 @@
-Welcome to the uwu wiki!
+uwu
